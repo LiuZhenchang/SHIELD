@@ -11,7 +11,7 @@
 	<arg name="frame_id" />
 	<arg name="max_vel" default="5.0" />
 	<arg name="max_acc" default="4.0" />
-	<arg name="mount_pitch" default="20" />
+	<arg name="mount_pitch" default="40" />
 
 	<!-- main node -->
 	<node pkg="exploration_manager" name="exploration_node_$(arg drone_id)" type="exploration_node"

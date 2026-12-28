@@ -527,10 +527,15 @@ namespace shield
                     }
                     case 2:
                     {
-                        if (!well_observed && ray_well_observed)
+                        if (fabs(ray_dir.dot(normal)) > raycast_cos_threshold2_ && ray_well_observed)
                         {
                             setCacheOccupancy(toAddress(idx), 0);
                         }
+                        break;
+                    }
+                    case 3:
+                    {
+                        setCacheOccupancy(toAddress(idx), 0);
                         break;
                     }
                     }

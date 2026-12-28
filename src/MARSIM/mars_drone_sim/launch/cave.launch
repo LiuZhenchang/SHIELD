@@ -5,7 +5,7 @@
 
         <arg name="drone_num" value="1" />
         <!-- <arg name="lidar_pitch" value="0.0"/> -->
-        <arg name="lidar_pitch" value="45.0" />
+        <arg name="lidar_pitch" value="40.0" />
         <arg name="frame_id" value="world" />
         <arg name="global_cloud_topic" value="/map_generator/global_cloud" />
         <arg name="odom_topic" value="/lidar_slam/odom" />

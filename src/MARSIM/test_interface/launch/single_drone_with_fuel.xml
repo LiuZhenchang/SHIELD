@@ -242,7 +242,7 @@
                 <param name="estimation_rate" value="10.0" />
                 <param name="polar_resolution" value="0.1" />
                 <param name="yaw_fov" value="360.0" />
-                <param name="lidar_pitch" value="20" />
+                <param name="lidar_pitch" value="$(arg lidar_pitch_)" />
                 <!-- <param name="vertical_fov" value="90.0"/> -->
                 <param name="vertical_fov" value="56.0" />
                 <param name="min_raylength" value="0.1" />
